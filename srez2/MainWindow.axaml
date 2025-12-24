@@ -1,0 +1,16 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="srez2.MainWindow"
+        Title="srez2">
+	<Grid RowDefinitions="Auto, *">
+		<StackPanel Grid.Row="0" Orientation="Horizontal" Spacing="5" Margin="10">
+			<Button Content="Инвентарь" Click="InventButton_Click"/>
+			<Button Content="Категории" Click="CategoryButton_Click"/>
+
+		</StackPanel>
+		<ContentControl Grid.Row="1" x:Name="MainContentControl" Margin="10,0,10,10"/>
+	</Grid>
+</Window>
